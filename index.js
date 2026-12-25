@@ -34,7 +34,7 @@ client.addListener('message#discussionsfeed', function (from, to, message) {
     //console.log('discussionsfeed: ' + from + ' => ' + to + ': ' + message);
 
     try {
-      var parsed = JSON.parse(message);
+      var parsed = JSON.parse(message.args[1]);
       var user = parsed.userName;
       var url = parsed.url;
 
